@@ -51,9 +51,3 @@ $ cat about.txt
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F3D3C0&height=100&section=footer" width="100%" />
 
 </div>
-
-**dream big, code bigger.**
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F3EBDD&height=85&section=footer" width="100%" />
-
-</div>
