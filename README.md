@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=20&duration=3000&pause=1000&color=C9817F&center=true&vCenter=true&width=500&lines=1337+student+%E2%99%A1;coffee+%2B+code+%2B+curiosity;currently+making+friends+with+C;learning+one+bug+at+a+time" />
 
-☕ 1337 student · 42 school · always learning
+☕ 1337 coding school · UM6P (42 network) · always learning
 
 ### ୨୧ welcome to my little corner ୨୧
 
